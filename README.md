@@ -1,4 +1,4 @@
-# Quick Commerce Growth
+# Quick-commerce growth automation
 
 Blinkit and Zepto: ads API automation, campaign scheduler, budget watch, ROI and inventory boards
 
